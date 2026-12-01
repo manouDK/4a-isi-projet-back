@@ -15,14 +15,12 @@ router = APIRouter(
 )
 
 
-# Récupérer tous les produits
+
 @router.get("")
 def get_products(
     session: Session = Depends(get_session)
 ):
-    """
-    Retourne la liste des produits enregistrés dans SQLite.
-    """
+
 
     statement = select(Product)
 

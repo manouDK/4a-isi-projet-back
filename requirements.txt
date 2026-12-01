@@ -1,2 +1,5 @@
 fastapi[standard]
 sqlmodel
+pwdlib[argon2]
+PyJWT
+python-dotenv

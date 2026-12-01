@@ -235,3 +235,5 @@ Thumbs.db
 
 # Node (gitmoji-cli)
 node_modules/
+
+.env
